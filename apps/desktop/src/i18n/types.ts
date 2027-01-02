@@ -545,6 +545,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
       microphoneInUse: string
       microphoneNeedsHttps: string
       microphonePermissionDenied: string
+      microphoneBlockedByWindows: string
       microphoneStartFailed: string
       microphoneUnsupported: string
       noMicrophone: string
@@ -5013,6 +5014,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
     attachImages: string
     clipboard: string
     noClipboardImage: string
+    clipboardFileElsewhere: string
     clipboardPasteFailed: string
     dropFiles: string
     dropFilesMore: (count: number) => string
@@ -5039,6 +5041,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
 
   /** The one-line description under each page's H1 (HADESK-387). */
   pageDescriptions: {
+    inbox: string
     library: string
     agent: string
     providers: string
